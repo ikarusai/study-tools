@@ -1,0 +1,10 @@
+{
+  "title": "Load and deflection of a cantilever",
+  "synthetic": true,
+  "method": "These invented readings illustrate a school lab. A student would clamp a strip, apply each load at its free end, and record vertical displacement relative to the unloaded tip. Fit deflection against load with a free intercept.",
+  "load_unit": "N",
+  "deflection_unit": "mm",
+  "exclusions": {
+    "T05": "In this synthetic trial, the clamp slipped before the reading was taken."
+  }
+}

@@ -1,0 +1,7 @@
+trial,load,load_unit,deflection,deflection_unit
+T01,0,N,0.1,mm
+T02,1,N,2.0,mm
+T03,2,N,4.1,mm
+T04,3,N,0.0060,m
+T05,4,N,12.5,mm
+T06,5,N,10.1,mm

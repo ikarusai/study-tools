@@ -1,0 +1,8 @@
+kind,label,start,end
+free,Monday evening,2027-05-10T17:00,2027-05-10T19:30
+fixed,Dinner,2027-05-10T18:00,2027-05-10T19:00
+free,Tuesday evening,2027-05-11T17:00,2027-05-11T19:30
+fixed,Dinner,2027-05-11T18:00,2027-05-11T19:00
+free,Wednesday evening,2027-05-12T20:00,2027-05-12T22:30
+fixed,Sleep,2027-05-12T22:00,2027-05-13T07:00
+extra,Optional Thursday hour,2027-05-13T17:00,2027-05-13T18:00

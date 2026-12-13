@@ -1,0 +1,6 @@
+id,topic,score_percent,minutes,exam,prerequisites
+forces,Forces,40,90,2027-05-12T09:00,
+moments,Moments,45,90,2027-05-14T09:00,forces
+waves,Waves,65,60,2027-05-14T09:00,
+circuits,Circuits,75,60,2027-05-14T09:00,
+optics,Optics,85,60,2027-05-14T09:00,waves
